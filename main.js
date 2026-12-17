@@ -119,7 +119,7 @@ if (downloadCvBtn) {
 }
 
 let typed = new Typed("#auto-type", {
-  strings: ["React Js Developer", "Next Js Developer", "MERN Stack Developer"],
+  strings: ["Full Stack Developer", "Next Js Developer", "Node Js Developer"],
   typeSpeed: 100,
   backSpeed: 100,
   loop: true,
